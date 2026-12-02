@@ -1,6 +1,10 @@
 # Verge Racers — Apex Tour
 
-A complete top-down racing game that runs offline in a desktop browser from static files.
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/funfunin/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/funfunin/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+A complete top-down racing game that runs offline in a desktop browser from static files. Built for the [make.fun](https://make.fun/bounty/best-racing-game-20261202-2000) bounty "Make the best racing game".
 
 **Six cars, four worlds:** pick from six original cars (Comet Sprint, Falcon GT,
 Badger Rally, Wasp Dart, Rhino Hauler, Ibis Coupe), each with its own top speed,
@@ -25,8 +29,12 @@ Going off the road drags the car and kills speed.
 
 ## Run it
 
-```
+```sh
 node serve.ts
 ```
 
 Then open http://localhost:8080 — no build step, no network requests.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
